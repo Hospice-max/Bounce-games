@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="ballGrad" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="58%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#9F1239" />
+    </radialGradient>
+  </defs>
+  <!-- Soft rounded sky badge -->
+  <rect width="64" height="64" rx="16" fill="#CFE8FF" />
+  <!-- Golden ring back -->
+  <ellipse cx="47" cy="33" rx="6" ry="18" fill="none" stroke="#D97706" stroke-width="4.5" />
+  <!-- Red rubber ball -->
+  <circle cx="29" cy="33" r="20" fill="url(#ballGrad)" stroke="#881337" stroke-width="2.8" />
+  <!-- Specular highlight -->
+  <ellipse cx="21" cy="22" rx="5.5" ry="3" transform="rotate(-28 21 22)" fill="rgba(255,255,255,0.75)" />
+  <!-- Cheeky winking face -->
+  <path
+    d="M18 29 L24 31.5 L18 34"
+    fill="none"
+    stroke="#1E293B"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="36" cy="30.5" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" />
+  <circle cx="37" cy="30.5" r="2.1" fill="#0F172A" />
+  <path
+    d="M22 39.5 Q29 44.5 36 38.5"
+    fill="none"
+    stroke="#1E293B"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <ellipse cx="31.5" cy="43" rx="2.8" ry="3.4" transform="rotate(12 31.5 43)" fill="#FDA4AF" stroke="#881337" stroke-width="1.2" />
+  <!-- Golden ring front arc -->
+  <path d="M47 15 A6 18 0 0 1 47 51" fill="none" stroke="#FBBF24" stroke-width="4.5" stroke-linecap="round" />
+</svg>
