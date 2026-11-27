@@ -1,6 +1,6 @@
 import { Check, Play, RotateCcw, Trophy, Volume2, VolumeX } from 'lucide-react';
 import { HudSnapshot } from '../game/types';
-import { Language, Translations } from '../i18n';
+import { Language, NUMBER_LOCALES, Translations } from '../i18n';
 
 interface OverlaysProps {
   hud: HudSnapshot;
@@ -16,6 +16,8 @@ interface OverlaysProps {
   onToggleMute: () => void;
 }
 
+const LANG_OPTIONS: Language[] = ['fr', 'en', 'de', 'es'];
+
 function LanguageSwitch({
   lang,
   onChangeLang,
@@ -29,28 +31,20 @@ function LanguageSwitch({
       role="group"
       aria-label="Language"
     >
-      <button
-        type="button"
-        onClick={() => onChangeLang('fr')}
-        className={`rounded-md px-2 py-1 transition-colors ${
-          lang === 'fr'
-            ? 'bg-white text-slate-900 shadow-xs'
-            : 'text-slate-500 hover:text-slate-800'
-        }`}
-      >
-        FR
-      </button>
-      <button
-        type="button"
-        onClick={() => onChangeLang('en')}
-        className={`rounded-md px-2 py-1 transition-colors ${
-          lang === 'en'
-            ? 'bg-white text-slate-900 shadow-xs'
-            : 'text-slate-500 hover:text-slate-800'
-        }`}
-      >
-        EN
-      </button>
+      {LANG_OPTIONS.map((code) => (
+        <button
+          key={code}
+          type="button"
+          onClick={() => onChangeLang(code)}
+          className={`rounded-md px-2 py-1 uppercase transition-colors ${
+            lang === code
+              ? 'bg-white text-slate-900 shadow-xs'
+              : 'text-slate-500 hover:text-slate-800'
+          }`}
+        >
+          {code}
+        </button>
+      ))}
     </div>
   );
 }
@@ -74,7 +68,7 @@ export function Overlays({
     name: hud.levelName,
     subtitle: '',
   };
-  const numberLocale = lang === 'fr' ? 'fr-FR' : 'en-US';
+  const numberLocale = NUMBER_LOCALES[lang];
 
   if (hud.gameState === 'TITLE_MENU') {
     return (

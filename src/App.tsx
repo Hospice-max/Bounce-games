@@ -12,7 +12,7 @@ import {
 } from './game/physics';
 import { createCameraState, renderGameWorld, updateCamera } from './game/renderer';
 import { BallState, GameState, HudSnapshot, InputState, LevelRuntime } from './game/types';
-import { detectInitialLanguage, Language, saveLanguage, TRANSLATIONS } from './i18n';
+import { detectInitialLanguage, Language, PAGE_TITLES, saveLanguage, TRANSLATIONS } from './i18n';
 
 const STORAGE_BEST_KEY = 'bounce_best_score';
 const STORAGE_COMPLETED_KEY = 'bounce_completed_levels';
@@ -55,7 +55,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = lang === 'fr' ? 'Bounce — Le Classique Nokia' : 'Bounce — Classic Nokia Game';
+    document.title = PAGE_TITLES[lang];
   }, [lang]);
 
   const handleChangeLang = useCallback((nextLang: Language) => {

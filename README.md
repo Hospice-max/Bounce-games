@@ -15,7 +15,7 @@ A responsive web recreation of the classic Nokia **Bounce** platformer, engineer
   - **Desktop**: Arrow keys, `WASD`, or `ZQSD` (AZERTY support) + `Space` to jump, `Esc`/`P` to pause, `R` to restart.
   - **Mobile & Tablet**: Adaptive viewport scaling and multi-touch virtual controls that appear automatically on touch devices (and can be toggled anytime from the HUD).
 - **Procedural Web Audio Synth**: Synthesized bounce, splash, ring chime, pneumatic size-change, and victory sound effects with a mute toggle.
-- **Automatic Language Detection**: Detects the browser's language (`EN` / `FR`) by default with a subtle switcher in the menu.
+- **Automatic Language Detection**: Detects the browser's language (`EN` / `FR` / `DE` / `ES`) by default with a subtle switcher in the menu.
 
 ## Running Locally
 

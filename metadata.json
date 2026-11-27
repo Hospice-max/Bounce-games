@@ -1,6 +1,6 @@
 {
   "name": "Bounce",
-  "description": "Le jeu classique Bounce de Nokia recréé pour être fluide et jouable sur tout type d'écran : clavier, tablette et smartphone tactile.",
+  "description": "The classic Nokia Bounce platformer rebuilt to play smoothly across desktop, tablet, and mobile screens.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }
